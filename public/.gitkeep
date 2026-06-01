@@ -1,0 +1,3 @@
+# Video files should be placed here:
+# - hero-developer.webm (primary, transparent WebM)
+# - hero-developer.mp4 (fallback for Safari)
