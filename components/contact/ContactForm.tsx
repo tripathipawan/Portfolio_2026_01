@@ -7,6 +7,7 @@ const projectTypes = [
   'UI/UX Design',
   'Front-end',
   'GenAI Integration',
+  'Web Developer',
   'Data Analysis',
   'Other',
 ];
